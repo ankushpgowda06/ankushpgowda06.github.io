@@ -572,7 +572,7 @@ const foc=()=>H/2/Math.tan(cam.fov*Math.PI/360);
 let pk=0;
 const rect=i=>{const r=ports[i].getBoundingClientRect();return i!==BA||pk<.001?r:{left:mix(r.left,0,pk),top:mix(r.top,0,pk),width:mix(r.width,W,pk),height:mix(r.height,H,pk)}};
 const camAt=(i,out,r)=>{const rad=Math.min(r.width,r.height)*.5*(i===BA?mix(fill[i],.7,pk):fill[i]);out.copy(view[i]).multiplyScalar(10*foc()/Math.max(60,rad)).add(spots[i]);return out};
-const frame=t=>{const dt=Math.min(.05,(t-last)/1000||.016);last=t;if(!calm||game.on)T+=dt;pk+=((game.on?1:0)-pk)*(calm?1:1-Math.exp(-dt*4));if(pk<.001)pk=0;
+const frame=t=>{const raw=(t-last)/1000||.016,dt=Math.min(.05,Math.max(.001,raw));last=t;if(!calm||game.on)T+=dt;pk+=((game.on?1:0)-pk)*(calm?1:1-Math.exp(-dt*4));if(pk<.001)pk=0;
  const s=where();sS=calm||first?s:sS+(s-sS)*(1-Math.exp(-dt*7));if(Math.abs(s-sS)<.0004)sS=s;nav(sS);
  const i=Math.min(N-2,Math.floor(sS)),k=sS-i,e=sm(k),ra=rect(i),rb=rect(i+1);
  camAt(i,a,ra);camAt(i+1,b,rb);cam.position.lerpVectors(a,b,e);const arc=Math.sin(Math.PI*e),dir=Math.sign(spots[i+1].x-spots[i].x)||1;cam.position.x+=dir*arc*17;cam.position.y+=arc*4;
@@ -596,7 +596,7 @@ const frame=t=>{const dt=Math.min(.05,(t-last)/1000||.016);last=t;if(!calm||game
  const j=Math.min(3,.18+sp*.9+Math.sin(T*31)*.03);probe.jet.scale.set(1,j,1);probe.jet.position.z=.42+j/2;
  stops.forEach((g,n)=>{if(n===GB||!g.tags)return;const on=Math.abs(sS-n)<.12&&!(n===BA&&pk>.02),r=ports[n].getBoundingClientRect();g.tags.forEach(([el,o,p])=>{if(!on){el.style.opacity=0;return}tmp.copy(p).applyMatrix4(o.matrixWorld).project(cam);const w=el.offsetWidth,x=Math.min(W-w-8,Math.max(8,(tmp.x+1)/2*W-w/2)),y=(1-tmp.y)/2*H-14;el.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;el.style.opacity=y>60&&y<H-20?1:0})});
  gl.render(scene,cam);first=0;
- if(!calm&&!document.hidden){slow=dt>.03?slow+1:Math.max(0,slow-1);if(slow>45&&dpr>.8){dpr=Math.max(.8,dpr*.75);slow=0;size()}}};
+ if(!calm&&!document.hidden){/* a long gap is a paused tab, not a slow device */slow=raw>.25?0:raw>.03?slow+1:Math.max(0,slow-1);if(slow>45&&dpr>.8){dpr=Math.max(.8,dpr*.75);slow=0;size()}}};
 size();
 if(calm){const go=()=>requestAnimationFrame(frame);addEventListener('scroll',go,{passive:true});addEventListener('resize',()=>{size();go()});go();game.wake=()=>{const l=t=>{frame(t);(game.on||pk>0)&&requestAnimationFrame(l)};requestAnimationFrame(l)}}
 else{addEventListener('resize',size);const loop=t=>{frame(t);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
