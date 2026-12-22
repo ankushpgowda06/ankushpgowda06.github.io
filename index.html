@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ankush P Gowda, data engineer</title>
+<meta name="description" content="Data engineer with 2+ years in fintech and pharma and a Master's in AI from London. Fly through my work, skills and results.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ankush P Gowda, data engineer">
+<meta property="og:description" content="Data engineer with 2+ years in fintech and pharma and a Master's in AI from London. Fly through my work, skills and results.">
+<meta name="theme-color" content="#150b14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23150b14'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23f2b492'/%3E%3Cellipse cx='16' cy='16' rx='14' ry='4' fill='none' stroke='%23a5e3ef' stroke-width='2' transform='rotate(-20 16 16)'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Unbounded:wght@400;500&display=swap">
+<style>
+/* One night palette in both themes: plum sky, Jupiter peach and cream, ice blue as the accent */
+:root,:root[data-theme]{color-scheme:dark;--sky:#150b14;--ink:#f8ece3;--soft:#d3bdb9;--peach:#f2b492;--ice:#a5e3ef;--line:#f8ece333;--panel:#22131fe6}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--sky)}
+body{margin:0;color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,Figtree,sans-serif;font-weight:500;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,46px)}
+p{margin:0;max-width:60ch}
+a{color:var(--ice)}
+button,.btn{font:600 16px/1.2 Figtree,system-ui,sans-serif;min-height:46px;padding:12px 20px;border-radius:99px;border:1px solid var(--line);background:#22131fcc;color:var(--ink);cursor:pointer;text-decoration:none;text-shadow:none;display:inline-flex;align-items:center;gap:10px}
+button:hover,.btn:hover{border-color:var(--ice)}
+.go{background:var(--peach);border-color:var(--peach);color:#25101a}
+.go:hover{background:#ffd0b4}
+:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#space{position:fixed;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+#tags{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#tags span{position:absolute;left:0;top:0;font-weight:600;font-size:14px;line-height:1.25;padding:4px 10px;border-radius:99px;background:#150b14cc;border:1px solid var(--line);white-space:nowrap;opacity:0;transition:opacity .4s}
+nav{position:fixed;inset:0 0 auto;z-index:5;padding:14px max(4vw,16px);background:linear-gradient(#150b14f5 58%,#150b1400)}
+nav ol{list-style:none;margin:0 auto;padding:0;max-width:1240px;display:flex;justify-content:space-between;position:relative}
+nav ol::before,nav i{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--line)}
+nav i{background:var(--ice);transform-origin:0 0;transform:scaleX(0)}
+nav a{position:relative;display:grid;justify-items:center;gap:4px;min-width:44px;min-height:44px;color:var(--soft);text-decoration:none;font-weight:500;font-size:14px;white-space:nowrap}
+nav li:first-of-type a{justify-items:start}nav li:last-child a{justify-items:end}
+nav a::before{content:"";width:14px;height:14px;margin:3px 0;border-radius:50%;background:var(--sky);border:2px solid var(--soft);transition:.3s}
+nav a:hover{color:var(--ink)}
+nav a[aria-current]{color:var(--ink)}
+nav a[aria-current]::before{background:var(--ice);border-color:var(--ice);box-shadow:0 0 0 5px #a5e3ef33}
+@media(max-width:760px){nav a:not([aria-current]) span{visibility:hidden}nav a span{width:0;display:flex;justify-content:center}nav li:first-of-type a span{justify-content:flex-start}nav li:last-child a span{justify-content:flex-end}}
+#auto{background:#22131ff2;position:fixed;right:max(4vw,16px);bottom:18px;z-index:5}
+#auto svg{width:16px;height:16px;fill:currentColor}
+@media(max-width:760px){#auto{width:48px;height:48px;padding:0;justify-content:center}#auto span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+</style>
+<canvas id="space" aria-hidden="true"></canvas>
+<div id="tags" aria-hidden="true"></div>
+<nav aria-label="Flight path"><ol><i id="bar"></i>
+<li><a href="#start"><span>Start</span></a></li>
+<li><a href="#launch"><span>Launch</span></a></li>
+<li><a href="#trigma"><span>Trigma.ai</span></a></li>
+<li><a href="#dpdzero"><span>DPDzero</span></a></li>
+<li><a href="#skills"><span>Skills</span></a></li>
+<li><a href="#query"><span>Query me</span></a></li>
+<li><a href="#contact"><span>Contact</span></a></li>
+</ol></nav>
+<button id="auto" type="button"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg><span>Autopilot</span></button>
+
+<style>
+section{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:100vh;margin:0 auto 50vh;padding:0 max(4vw,16px)}
+section:last-of-type{margin-bottom:0}
+.txt{align-self:center;display:grid;gap:20px;padding:90px 0;max-width:580px;justify-items:start;text-shadow:0 0 14px var(--sky),0 0 4px var(--sky)}
+.port{position:sticky;top:0;height:100vh}
+section.left{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.left .txt{order:2;justify-self:end}
+.lead{font-size:clamp(18px,1.7vw,22px);line-height:1.45}
+.soft{color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+#start h1{font-size:clamp(40px,6vw,76px);line-height:1}
+#start .txt{gap:24px}
+@media(max-width:760px){
+ section,section.left{grid-template-columns:minmax(0,1fr);align-content:start;margin-bottom:50vh}
+ .port{order:-1;position:relative;height:50vh;margin-top:64px}
+ #start .port{height:42vh}
+ .left .txt{order:0;justify-self:start}
+ .txt{padding:8px 0 90px}
+}
+</style>
+<section id="start">
+ <div class="txt">
+  <h1>Ankush P Gowda</h1>
+  <p class="lead">I'm a data engineer. I take raw, complicated data and turn it into something a business can rely on.</p>
+  <p class="soft">Two years building pipelines in fintech and pharma, with a Master's in AI from London. Based in Bengaluru and free to start now.</p>
+  <div class="row"><a class="btn go" href="#launch">Begin the flight</a><a class="btn" href="#contact">Contact me</a></div>
+ </div>
+ <div class="port"></div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;width:100%}
+.steps li{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line)}
+.steps b{display:block;font-weight:600}
+.steps span{color:var(--soft)}
+</style>
+<section id="launch" class="left">
+ <div class="txt">
+  <h2>Mysuru to London</h2>
+  <p class="lead">I trained as an engineer in India, then moved to the UK to study artificial intelligence.</p>
+  <ul class="steps">
+   <li><span>2018 to 2022</span><div><b>Bachelor of Technology</b><span>Maharaja Institute of Technology Mysore</span></div></li>
+   <li><span>2022 to 2023</span><div><b>MSc Artificial Intelligence</b><span>Royal Holloway, University of London</span></div></li>
+  </ul>
+  <p>What I enjoy most is the step before the model or the dashboard: getting messy data into a shape people can trust. I speak English, Hindi and Kannada.</p>
+ </div>
+ <div class="port"></div>
+</section>
+
+<style>
+.when{color:var(--peach);font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;margin:0;width:100%}
+.figs div{border-top:1px solid var(--line);padding-top:10px}
+.figs dt{color:var(--soft);line-height:1.4;font-size:16px}
+.figs dd{margin:0 0 4px;font:500 clamp(24px,2.5vw,34px)/1.15 Unbounded,Figtree,sans-serif;color:var(--ice)}
+.figs div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+</style>
+<section id="trigma">
+ <div class="txt">
+  <h2>Trigma.ai</h2>
+  <p class="when">Data Engineer, London. August 2024 to August 2025</p>
+  <p>I built PySpark pipelines on Databricks for 8+ clinical and real-world evidence datasets. Raw records entered a bronze layer, were cleaned in silver, and came out in gold ready for clinical trial reporting in Snowflake.</p>
+  <p>I also used NLP to turn medical literature and physician notes into structured data, and prepared datasets for patient risk and drug response models.</p>
+  <dl class="figs">
+   <div><dt>faster processing</dt><dd>4–5×</dd></div>
+   <div><dt>of data quality issues resolved</dt><dd>95%+</dd></div>
+   <div><dt>faster reporting turnaround</dt><dd>~40%</dd></div>
+   <div><dt>less manual review</dt><dd>~30%</dd></div>
+  </dl>
+ </div>
+ <div class="port"></div>
+</section>
+
+<section id="dpdzero" class="left">
+ <div class="txt">
+  <h2>DPDzero</h2>
+  <p class="when">Data Engineer, Bengaluru. October 2025 to November 2026</p>
+  <p>Banks and lenders send their collections data in different formats. I owned the Python pipelines that pulled it into one lakehouse, built on Amazon S3 and Apache Iceberg, where teams could query it with plain SQL.</p>
+  <p>Large files ran through PySpark on Databricks and small ones through Polars. Call events streamed in through Kafka. Power BI dashboards sat on top.</p>
+  <dl class="figs">
+   <div><dt>faster runs after moving Pandas jobs to Polars</dt><dd>5×</dd></div>
+   <div><dt>monthly revenue uplift from the dashboards</dt><dd>1–3%</dd></div>
+   <div><dt>smaller case backlogs</dt><dd>12–18%</dd></div>
+   <div><dt>records handled</dt><dd>1M+</dd></div>
+  </dl>
+ </div>
+ <div class="port"></div>
+</section>
+
+<style>
+.wide{display:block;padding-top:96px;padding-bottom:90px}
+.wide>.port{position:absolute;inset:0 0 auto;height:100vh}
+.in{position:relative;max-width:1240px;margin:0 auto;display:grid;gap:26px;text-shadow:0 0 12px var(--sky),0 0 4px var(--sky)}
+button[aria-pressed=true]{background:var(--ice);border-color:var(--ice);color:#12202a}
+#chart{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 44px}
+#chart article{position:relative}
+#chart h3{font-size:17px;font-weight:400;margin-bottom:14px;color:var(--peach)}
+#chart svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+#chart path{fill:none;stroke:var(--ice);stroke-opacity:.4;stroke-width:1.2}
+#chart ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 26px;position:relative}
+#chart li{display:grid;justify-items:center;gap:5px;font-weight:500;line-height:1.25;transition:opacity .3s;text-align:center}
+#chart li:nth-child(3n+2){margin-top:26px}#chart li:nth-child(4n+3){margin-top:12px}
+#chart li::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--ink);box-shadow:0 0 0 4px #f8ece326,0 0 16px 3px #f8ece366;transition:.3s}
+#chart li.hit::before{background:var(--ice);box-shadow:0 0 0 6px #a5e3ef33,0 0 22px 6px #a5e3ef88;transform:scale(1.3)}
+#chart li.dim{opacity:.45}
+</style>
+<section id="skills" class="wide">
+ <div class="port"></div>
+ <div class="in">
+  <h2>Star chart of my tools</h2>
+  <div class="row" id="lens" role="group" aria-label="Highlight tools by job">
+   <button type="button" data-k="" aria-pressed="true">All tools</button>
+   <button type="button" data-k="DPDzero" aria-pressed="false">Used at DPDzero</button>
+   <button type="button" data-k="Trigma.ai" aria-pressed="false">Used at Trigma.ai</button>
+  </div>
+  <div id="chart"></div>
+ </div>
+</section>
+
+<style>
+#con{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2.4vw,28px);display:grid;gap:18px;max-width:900px;text-shadow:none}
+#con form{display:flex;flex-wrap:wrap;gap:10px}
+#con input{flex:1 1 320px;font:500 16px/1.4 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:#150b14;border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+.scroll{overflow-x:auto}
+#con table{border-collapse:collapse;width:100%}
+#con th,#con td{text-align:left;padding:10px 18px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+#con th{color:var(--peach);font-weight:600}
+#con td:last-child,#con th:last-child{padding-right:0}
+code{font:500 .92em ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+@media(max-width:600px){#con table{font-size:15px}}
+</style>
+<section id="query" class="wide">
+ <div class="port"></div>
+ <div class="in">
+  <h2>Query my career in SQL</h2>
+  <p class="lead">My CV is loaded as five small tables. Pick a question, or write your own.</p>
+  <div id="con">
+   <div class="row" id="ask"></div>
+   <form id="sqlform"><input id="sql" name="sql" aria-label="SQL query" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="go">Run query</button></form>
+   <div class="scroll" id="out" aria-live="polite"></div>
+   <p class="soft">Tables: <code>jobs</code>, <code>results</code>, <code>skills</code>, <code>education</code>, <code>hiring</code>. Works with <code>WHERE</code>, <code>LIKE</code>, <code>COUNT(*)</code>, <code>GROUP BY</code>, <code>ORDER BY</code> and <code>LIMIT</code>.</p>
+  </div>
+ </div>
+</section>
+
+<style>
+#contact .mail{font:500 clamp(17px,1.9vw,24px)/1.3 Unbounded,Figtree,sans-serif;color:var(--ink);text-decoration-color:var(--ice);text-underline-offset:6px;overflow-wrap:anywhere}
+</style>
+<section id="contact">
+ <div class="txt">
+  <h2>Cross the event horizon</h2>
+  <p class="lead">I'm looking for a data engineering team working on harder problems and larger platforms. If that's yours, send a signal. I can start right away.</p>
+  <a class="mail" href="mailto:ankushpgowda06@gmail.com">ankushpgowda06@gmail.com</a>
+  <div class="row"><button class="go" type="button" id="copy">Copy email</button><a class="btn" href="https://www.linkedin.com/in/ankushpgowda/" rel="noopener">LinkedIn profile</a><a class="btn" href="#start">Fly back to the start</a></div>
+ </div>
+ <div class="port"></div>
+</section>
+
+<script>
+{ // ---------- data, star chart, SQL console, controls ----------
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const D='DPDzero',T='Trigma.ai',B=T+', '+D;
+const groups={
+ 'Programming':[['Python',D],['PySpark',B],['SQL',D],['Pandas',D],['Polars',D],['NumPy','']],
+ 'Big data and lakehouse':[['Databricks',B],['Delta Lake',T],['Medallion architecture',T],['Apache Kafka',D],['Apache Iceberg',D]],
+ 'Warehouses and databases':[['Snowflake',T],['Redshift',''],['PostgreSQL',''],['MongoDB',''],['DynamoDB','']],
+ 'AWS':[['S3',D],['Glue',D],['Athena',D],['Lambda',D],['Step Functions',D],['CloudWatch',D],['Lake Formation',''],['RDS','']],
+ 'Tools and DevOps':[['Prefect',D],['Terraform',D],['Git',''],['Docker',''],['MLflow','']],
+ 'Dashboards':[['Power BI',D],['Tableau',''],['Looker',''],['Superset',''],['QuickSight','']],
+ 'Azure and Fabric (basic)':[['Azure Data Services',''],['Fabric Lakehouse',''],['Fabric Warehouse',''],['Data Factory','']]
+};
+const db={
+ jobs:[{company:T,role:'Data Engineer',city:'London',field:'Pharma',started:'2024-08',ended:'2025-08'},{company:D,role:'Data Engineer',city:'Bengaluru',field:'Fintech',started:'2025-10',ended:'2026-11'}],
+ results:[[T,'Faster processing','4–5×'],[T,'Data quality issues resolved','95%+'],[T,'Faster reporting turnaround','~40%'],[T,'Less manual review','~30%'],[T,'Higher model accuracy','~20%'],[D,'Faster small-data jobs','5×'],[D,'Monthly revenue uplift','1–3%'],[D,'Smaller case backlogs','12–18%']].map(([company,result,figure])=>({company,result,figure})),
+ skills:Object.entries(groups).flatMap(([area,l])=>l.map(([tool,used_at])=>({tool,area,used_at}))),
+ education:[{degree:'BTech',subject:'Engineering',school:'Maharaja Institute of Technology Mysore',started:2018,ended:2022},{degree:'MSc',subject:'Artificial Intelligence',school:'Royal Holloway, University of London',started:2022,ended:2023}],
+ hiring:[['When can you start?','Right away'],['Where are you based?','Bengaluru, India'],['What role do you want?','Data engineer'],['Which languages do you speak?','English, Hindi, Kannada'],['How do I reach you?','ankushpgowda06@gmail.com']].map(([question,answer])=>({question,answer}))
+};
+$('#chart').innerHTML=Object.entries(groups).map(([g,l])=>`<article><svg aria-hidden="true"><path/></svg><h3>${g}</h3><ul>${l.map(([n,u])=>`<li data-u="${u}">${n}</li>`).join('')}</ul></article>`).join('');
+const link=()=>$$('#chart article').forEach(a=>{const o=a.getBoundingClientRect();
+ a.querySelector('path').setAttribute('d',[...a.querySelectorAll('li')].map((l,i)=>{const r=l.getBoundingClientRect(),q=i&&l.previousElementSibling.getBoundingClientRect();return (i&&r.left>q.left?'L':'M')+(r.left-o.left+r.width/2).toFixed(1)+' '+(r.top-o.top+6).toFixed(1)}).join(''))});
+const chartRO=new ResizeObserver(link);chartRO.observe($('#chart'));document.fonts?.ready.then(link);
+$('#lens').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;
+ $$('#lens button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ $$('#chart li').forEach(l=>{const h=k&&l.dataset.u.includes(k);l.classList.toggle('hit',!!h);l.classList.toggle('dim',!!k&&!h)})};
+
+// A small SELECT engine over the tables above
+const run=src=>{
+ const lits=[];let s=src.trim().replace(/;+\s*$/,'').replace(/'([^']*)'|"([^"]*)"/g,(m,a,b)=>'@'+(lits.push(a??b)-1)+'@').replace(/\s+/g,' ');
+ const m=/^select (.+?) from (\w+)(?: where (.+?))?(?: group by (\w+))?(?: order by (\w+|count\(\*\))(?: (asc|desc))?)?(?: limit (\d+))?$/i.exec(s);
+ if(!m)throw 'I can only read SELECT queries, for example: SELECT * FROM jobs';
+ const [,cols,tab,where,grp,ord,dir,lim]=m,rows=db[tab.toLowerCase()];
+ if(!rows)throw `There is no table called ${tab}. Try ${Object.keys(db).join(', ')}.`;
+ const names=Object.keys(rows[0]),col=c=>{const n=c.trim().toLowerCase();if(!names.includes(n))throw `${tab} has no column called ${c.trim()}. It has ${names.join(', ')}.`;return n};
+ const val=v=>(v=v.trim(),/^@\d+@$/.test(v)?lits[v.slice(1,-1)]:v),lo=x=>String(x).toLowerCase();
+ const test=c=>{const t=/^(\w+) ?(not like|like|!=|<>|>=|<=|=|>|<) ?(.+)$/i.exec(c.trim());if(!t)throw `I couldn't read this condition: ${c}`;
+  const k=col(t[1]),op=t[2].toLowerCase(),v=lo(val(t[3])),re=new RegExp('^'+v.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/%/g,'.*').replace(/_/g,'.')+'$');
+  return r=>{const x=lo(r[k]);return{'like':re.test(x),'not like':!re.test(x),'=':x===v,'!=':x!==v,'<>':x!==v,'>':x>v,'<':x<v,'>=':x>=v,'<=':x<=v}[op]}};
+ const ors=where?where.split(/ or /i).map(o=>o.split(/ and /i).map(test)):null;
+ let set=ors?rows.filter(r=>ors.some(a=>a.every(f=>f(r)))):rows.slice();
+ const list=cols.split(',').map(c=>c.trim()),isC=c=>/^count\(\*\)$/i.test(c),C='count(*)';let out;
+ if(grp||list.some(isC)){const g=grp&&col(grp),by=new Map();if(!g)by.set('',[]);
+  set.forEach(r=>{const k=g?r[g]:'';by.has(k)||by.set(k,[]);by.get(k).push(r)});
+  out=[...by].map(([k,l])=>Object.fromEntries(list.map(c=>isC(c)?[C,l.length]:col(c)===g?[g,k]:(()=>{throw `Add ${c} to GROUP BY, or remove it.`})())));
+ }else{const want=list.includes('*')?names:list.map(col);if(ord){const o=col(ord);set.sort((a,b)=>a[o]>b[o]?1:a[o]<b[o]?-1:0);if(/desc/i.test(dir))set.reverse()}
+  out=set.map(r=>Object.fromEntries(want.map(c=>[c,r[c]])))}
+ if(ord&&(grp||list.some(isC))){const o=isC(ord)?C:col(ord);out.sort((a,b)=>a[o]>b[o]?1:a[o]<b[o]?-1:0);if(/desc/i.test(dir))out.reverse()}
+ return lim?out.slice(0,+lim):out};
+const show=()=>{try{const r=run($('#sql').value);
+  $('#out').innerHTML=r.length?`<table><thead><tr>${Object.keys(r[0]).map(k=>`<th>${esc(k)}</th>`).join('')}</tr></thead><tbody>${r.map(x=>`<tr>${Object.values(x).map(v=>`<td>${v===''?'Not tied to one job':esc(v)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:'<p>No rows match that query.</p>'}
+ catch(e){$('#out').innerHTML=`<p>${esc(typeof e==='string'?e:'That query did not run. Check the spelling and try again.')}</p>`}};
+const asks=[['What have you achieved?',"SELECT company, result, figure FROM results"],['Where have you worked?',"SELECT company, city, field, started, ended FROM jobs"],['Which tools at DPDzero?',"SELECT tool, area FROM skills WHERE used_at LIKE '%DPDzero%'"],['Can we hire you?',"SELECT question, answer FROM hiring"]];
+$('#ask').innerHTML=asks.map((a,i)=>`<button type="button" data-i="${i}">${a[0]}</button>`).join('');
+$('#ask').onclick=e=>{const b=e.target.closest('button');if(b){$('#sql').value=asks[b.dataset.i][1];show()}};
+$('#sqlform').onsubmit=e=>{e.preventDefault();show()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({q:$('#sql').value}));
+const boot=d=>{$('#sql').value=d?.q||asks[0][1];show()};boot(hot?.data);hot?.ready?.(d=>d?.q&&boot(d));
+$('#copy').onclick=async e=>{let ok=1;try{await navigator.clipboard.writeText('ankushpgowda06@gmail.com')}catch{ok=0;getSelection().selectAllChildren($('.mail'))}
+ e.target.textContent=ok?'Email copied':'Selected, now press copy';setTimeout(()=>e.target.textContent='Copy email',2500)};
+
+// Smooth jumps and the autopilot tour
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,secs=$$('section'),ease=t=>t<.5?4*t*t*t:1-(-2*t+2)**3/2;
+let fly=0;const land=()=>{cancelAnimationFrame(fly);fly=0;$('#auto span').textContent='Autopilot';$('#auto path').setAttribute('d','M3 1.5v13l11-6.5z')};
+const glide=(y,ms,then,f=ease)=>{const y0=scrollY,t0=performance.now();const go=t=>{const k=Math.min(1,(t-t0)/ms);scrollTo({top:y0+(y-y0)*f(Math.max(0,k)),behavior:'instant'});k<1?fly=requestAnimationFrame(go):then()};fly=requestAnimationFrame(go)};
+const topOf=s=>s.getBoundingClientRect().top+scrollY;
+const tour=i=>{if(i>=secs.length)return land();const s=secs[i],a=topOf(s);glide(a,Math.min(4200,600+Math.abs(a-scrollY)*2.2),()=>{const b=Math.max(a,a+s.offsetHeight-innerHeight);glide(b,Math.max(4500,(b-a)*9),()=>tour(i+1),t=>t)})};
+if(calm)$('#auto').hidden=true;
+$('#auto').onclick=()=>{if(fly)return land();let i=secs.findIndex(s=>topOf(s)>scrollY+40);if(i<0)i=0;$('#auto span').textContent='Stop autopilot';$('#auto path').setAttribute('d','M3 3h10v10H3z');tour(i)};
+for(const ev of['wheel','touchstart','keydown'])addEventListener(ev,e=>{if(fly&&(ev==='wheel'||!e.target.closest?.('#auto')))land()},{passive:true});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||calm)return;e.preventDefault();land();const s=$(a.getAttribute('href'));glide(topOf(s),Math.min(2600,500+Math.abs(topOf(s)-scrollY)*.5),()=>{fly=0;history.replaceState(null,'',a.getAttribute('href'))})});
+}
+</script>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{ // ---------- the universe ----------
+const $$=s=>[...document.querySelectorAll(s)],secs=$$('section'),ports=secs.map(s=>s.querySelector('.port')),links=$$('nav a'),bar=document.querySelector('#bar');
+const N=secs.length,mix=(a,b,t)=>a+(b-a)*t,sm=t=>(t=Math.min(1,Math.max(0,t)),t*t*(3-2*t));
+// Where we are on the flight path: whole numbers hold at a stop, fractions are in transit
+const where=()=>{const H=innerHeight,r=secs.map(s=>s.getBoundingClientRect());
+ for(let i=0;i<N-1;i++){const b=r[i].bottom-H*.8,a=r[i+1].top-H*.3;if(b>0)return i;if(a>0)return i+(-b)/(a-b)}return N-1};
+const nav=s=>{const k=Math.round(s);links.forEach((l,i)=>i===k?l.setAttribute('aria-current','true'):l.removeAttribute('aria-current'));const o=bar.parentElement.getBoundingClientRect(),dot=l=>{const b=l.getBoundingClientRect(),j=links.indexOf(l);return(j===0?7:j===N-1?b.width-7:b.width/2)+b.left-o.left},j=Math.min(N-2,Math.floor(s));bar.style.transform=`scaleX(${mix(dot(links[j]),dot(links[j+1]),s-j)/o.width})`};
+let gl;
+try{gl=new THREE.WebGLRenderer({canvas:document.querySelector('#space'),antialias:true,powerPreference:'high-performance'})}catch(e){gl=null}
+if(!gl){
+ document.body.insertAdjacentHTML('beforeend','<style>.port{background:radial-gradient(circle at 38% 36%,#ffe3cc,#e79c78 38%,#7a3a45 62%,#22101f 70%,#0000 71%)}.wide>.port{background:none}</style>');
+ addEventListener('scroll',()=>nav(where()),{passive:true});nav(where());
+}else{
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,V=(x,y,z)=>new THREE.Vector3(x,y,z),C=h=>new THREE.Color(h);
+const tmpV=V(0,0,0),scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.5,3000),L=V(-.78,.36,.5).normalize();
+gl.setClearColor(0x150b14);
+const noise=`
+float h(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float n(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
+return mix(mix(mix(h(i),h(i+vec3(1,0,0)),f.x),mix(h(i+vec3(0,1,0)),h(i+vec3(1,1,0)),f.x),f.y),mix(mix(h(i+vec3(0,0,1)),h(i+vec3(1,0,1)),f.x),mix(h(i+vec3(0,1,1)),h(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float f(vec3 p){float a=.5,s=0.;for(int i=0;i<6;i++){s+=a*n(p);p=p*2.03+7.1;a*=.5;}return s;}`;
+// Paint each world once into a texture; alpha carries height
+const flat=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
+const paint=(w,body)=>{const rt=new THREE.WebGLRenderTarget(w,w/2,{generateMipmaps:true,minFilter:THREE.LinearMipmapLinearFilter,wrapS:THREE.RepeatWrapping});rt.texture.anisotropy=gl.capabilities.getMaxAnisotropy();
+ const m=new THREE.ShaderMaterial({depthTest:false,vertexShader:'varying vec2 u;void main(){u=uv;gl_Position=vec4(position.xy,0.,1.);}',fragmentShader:'precision highp float;varying vec2 u;'+noise+`void main(){float a=u.x*6.2831853,b=u.y*3.14159265;vec3 p=vec3(-cos(a)*sin(b),-cos(b),sin(a)*sin(b));vec3 c;float t=0.;${body} gl_FragColor=vec4(c,t);}`});
+ const q=new THREE.Mesh(new THREE.PlaneGeometry(2,2),m),s=new THREE.Scene();s.add(q);gl.setRenderTarget(rt);gl.render(s,flat);gl.setRenderTarget(null);m.dispose();return rt.texture};
+const giant=`vec3 q=p*3.;float w1=f(q+f(q*1.7)*1.6);float lat=p.y*8.5+(w1-.5)*1.5+(f(p*vec3(9,22,9))-.5)*.7;
+ vec3 sp=p-normalize(vec3(-.35,-.36,.86));sp.y*=1.9;float sd=length(sp);float sw=smoothstep(.42,.05,sd);lat+=sw*sin(sd*46.-f(p*8.)*5.)*.5;
+ float b1=.5+.5*sin(lat*1.55),b2=.5+.5*sin(lat*3.7+1.3);
+ c=mix(vec3(.96,.86,.76),vec3(.89,.56,.40),smoothstep(.25,.8,b1));c=mix(c,vec3(.55,.24,.25),smoothstep(.55,1.,b2)*.75);c=mix(c,vec3(1.,.95,.88),smoothstep(.62,.8,f(p*vec3(6,26,6)+w1))*.7);
+ c=mix(c,vec3(.45,.47,.58),smoothstep(.62,.98,abs(p.y))*.75);c=mix(c,vec3(.80,.32,.25),smoothstep(.24,.12,sd)*.85);c*=.86+.28*f(p*24.);t=w1;`;
+const ocean=`float e=f(p*2.1+3.),d=f(p*7.+e*2.);float land=smoothstep(.50,.53,e*.8+d*.22);
+ c=mix(vec3(.05,.20,.30),vec3(.16,.47,.55),smoothstep(.34,.5,e*.8+d*.22));vec3 g=mix(vec3(.72,.52,.40),vec3(.46,.42,.32),smoothstep(.4,.6,d));g=mix(g,vec3(.93,.86,.78),smoothstep(.62,.72,d));c=mix(c,g,land);
+ c=mix(c,vec3(.95,.96,.97),smoothstep(.80,.90,abs(p.y)+(d-.5)*.25));float k=smoothstep(.50,.74,f(p*vec3(3,5,3)+f(p*4.)*1.7+9.));c=mix(c,vec3(1.,.96,.93),k*.92);t=land*d*.6+k*.35;`;
+const core=`float e=f(p*4.+f(p*6.)*1.4);c=mix(vec3(.62,.36,.16),vec3(1.,.80,.44),smoothstep(.3,.66,e));c=mix(c,vec3(1.,.95,.78),smoothstep(.62,.78,e));t=e;`;
+const ice=`float e=f(p*2.6),r=1.-abs(f(p*5.+e)*2.-1.),r2=1.-abs(f(p*11.+e*3.)*2.-1.);c=mix(vec3(.55,.76,.84),vec3(.94,.98,1.),smoothstep(.3,.62,e));
+ c=mix(c,vec3(.18,.42,.56),smoothstep(.93,.995,r)*.85);c=mix(c,vec3(.62,.46,.46),smoothstep(.95,1.,r2)*.5);c=mix(c,vec3(1.),smoothstep(.55,.95,abs(p.y))*.7);t=e*.5-smoothstep(.9,1.,r)*.25;`;
+const rock=`float e=f(p*3.),d=f(p*13.);c=mix(vec3(.40,.31,.31),vec3(.84,.70,.62),e*.7+d*.4);float a1=0.;for(int i=0;i<9;i++){float fi=float(i);vec3 o=normalize(vec3(h(vec3(fi,1.,2.)),h(vec3(3.,fi,1.)),h(vec3(5.,2.,fi)))-.5);float r=length(p-o),z=.12+.22*h(vec3(fi));a1+=smoothstep(z*1.15,z,r)*(smoothstep(z*.55,z,r)-.72);}c*=1.+a1*.45;t=e*.5+a1*.35;`;
+const sky=`vec3 q=p*1.6;float a1=f(q+f(q*1.3)*1.8),b2=f(q*1.4+11.),bd=abs(p.y*.8+p.x*.35+(b2-.5)*.9);c=vec3(.082,.043,.078);c+=vec3(.30,.11,.12)*smoothstep(.45,.85,a1)*smoothstep(.95,.05,bd);c+=vec3(.05,.12,.16)*smoothstep(.5,.85,b2)*smoothstep(1.,.2,bd);c-=vec3(.05,.03,.045)*smoothstep(.5,.75,f(q*3.+4.))*smoothstep(.6,0.,bd);t=1.;`;
+
+const ball=new THREE.SphereGeometry(1,96,64);
+const world=(R,map,rim,o={})=>{const g=new THREE.Group();
+ const m=new THREE.Mesh(ball,new THREE.ShaderMaterial({uniforms:{t:{value:map},L:{value:L},rim:{value:C(rim)},b:{value:o.bump??6},glow:{value:o.glow||0},px:{value:1/map.image.width}},
+ vertexShader:'varying vec2 u;varying vec3 N,P;void main(){u=uv;N=normalize(mat3(modelMatrix)*normal);vec4 w=modelMatrix*vec4(position,1.);P=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}',
+ fragmentShader:`uniform sampler2D t;uniform vec3 L,rim;uniform float b,glow,px;varying vec2 u;varying vec3 N,P;void main(){vec4 c=texture2D(t,u);vec3 n=normalize(N),v=normalize(cameraPosition-P);
+ vec3 e=normalize(cross(vec3(0,1,0),n)+1e-4),r=cross(n,e);float dx=texture2D(t,u+vec2(px*2.,0)).a-c.a,dy=texture2D(t,u+vec2(0,px*4.)).a-c.a;n=normalize(n-(e*dx+r*dy)*b);
+ float l=dot(n,L),d=smoothstep(-.12,.95,l),f=pow(1.-max(0.,dot(normalize(N),v)),3.);vec3 k=c.rgb*(d*1.25+.018)+rim*f*smoothstep(-.25,.6,dot(normalize(N),L))*.9;k=mix(k,c.rgb*1.15+rim*f*.4,glow);gl_FragColor=vec4(k,1.);}`}));
+ m.scale.setScalar(R);m.rotation.z=o.tilt||0;g.add(m);g.body=m;
+ const air=new THREE.Mesh(ball,new THREE.ShaderMaterial({side:THREE.BackSide,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,uniforms:{L:{value:L},c:{value:C(rim)},g:{value:o.glow||0}},
+ vertexShader:'varying vec3 N,P;void main(){N=normalize(mat3(modelMatrix)*normal);vec4 w=modelMatrix*vec4(position,1.);P=w.xyz;gl_Position=projectionMatrix*viewMatrix*w;}',
+ fragmentShader:'uniform vec3 L,c;uniform float g;varying vec3 N,P;void main(){float d=-dot(normalize(N),normalize(cameraPosition-P)),i=pow(clamp(d*1.9,0.,1.),3.);gl_FragColor=vec4(c*i*mix(smoothstep(-.35,.7,dot(normalize(N),L)),1.,g)*.62,1.);}'}));
+ air.scale.setScalar(R*1.17);g.add(air);return g};
+
+// Particle rings, layers and the galaxy share one shader
+const ptMat=(o={})=>new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:o.add?THREE.AdditiveBlending:THREE.NormalBlending,uniforms:{T:{value:0},S:{value:1},sp:{value:o.sp??1},R:{value:o.R||0},L:{value:L},al:{value:o.al??1},E:{value:-9}},
+ vertexShader:`attribute vec4 a;attribute vec3 c;uniform float T,S,sp,R,E;uniform vec3 L;varying vec3 k;varying float o,f;void main(){float g=a.y+T*sp/pow(max(a.x,.6),1.1);vec4 w=modelMatrix*vec4(a.x*cos(g),a.z,a.x*sin(g),1.);
+ vec3 q=w.xyz-modelMatrix[3].xyz;float t=dot(q,L);o=(t<0.&&length(q-L*t)<R)?.1:1.;k=c;vec4 m=viewMatrix*w;gl_PointSize=clamp(a.w*S/-m.z,1.,14.);gl_Position=projectionMatrix*m;f=smoothstep(E-.12,E+.22,gl_Position.x/gl_Position.w);}`,
+ fragmentShader:'uniform float al;varying vec3 k;varying float o,f;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(k*o,f*al*smoothstep(.5,.22,d));}'});
+const swarm=(n,make,o)=>{n=Math.floor(n);const A=new Float32Array(n*4),K=new Float32Array(n*3);for(let i=0;i<n;i++){const r=make(i/n,i);A.set(r.slice(0,4),i*4);K.set([r[4].r,r[4].g,r[4].b],i*3)}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(n*3),3));g.setAttribute('a',new THREE.BufferAttribute(A,4));g.setAttribute('c',new THREE.BufferAttribute(K,3));const p=new THREE.Points(g,ptMat(o));p.frustumCulled=false;return p};
+const R=Math.random,G=()=>(R()+R()+R()-1.5)/1.5,small=innerWidth<760?.55:1,tint=(a,b,t,v=.25)=>C(a).lerp(C(b),t).multiplyScalar(1-v+R()*v*1.4);
+
+const spots=[[34,0],[-34,8],[30,-6],[-32,6],[6,4],[6,4],[34,-4]].map((p,i)=>V(p[0],p[1],-150*(i===5?4:i>5?i-1:i)));
+const view=[[.05,.17,1],[-.1,.08,1],[.06,.34,1],[-.05,.16,1],[0,.75,1],[.5,.22,1],[0,.04,1]].map(p=>V(...p).normalize());
+const fill=[1.02,.92,.98,.92,1.7,1.9,1.3];
+const stops=[];const spin=[],pts=[];
+const at=(i,...o)=>{const g=new THREE.Group();g.position.copy(spots[i]);o.forEach(x=>g.add(x));scene.add(g);stops[i]=g;return g};
+
+{const w=world(9,paint(2048,giant),0xffc9a6,{tilt:.12,bump:1.2});spin.push([w.body,.02]);
+ const r=swarm(15000*small,()=>{let t;do t=R();while((t>.46&&t<.53)||R()>.45+.55*Math.sin(t*34)**2);return[11.6+t*8.4,R()*6.283,G()*.05,.045+R()*.06,tint(0xf6e2d0,0xc98a78,t)]},{R:9,sp:.5});r.rotation.set(.1,0,-.3);pts.push(r);at(0,w,r)}
+{const w=world(10,paint(1024,ocean),0xa5e3ef,{tilt:.35,bump:3});spin.push([w.body,.035]);const m=world(1.25,paint(512,rock),0x6b5a5a,{bump:5});m.position.set(10.5,5.5,2);spin.push([m.body,.05]);at(1,w,m)}
+{const w=world(2.9,paint(1024,core),0xffd9a0,{glow:.55,bump:2});spin.push([w.body,.06]);
+ const o=(n,r0,r1,j,a,b,s,q)=>swarm(n*small,(t,i)=>{const lane=q?Math.round(R()*q)/q:R();return[mix(r0,r1,lane)+G()*j,R()*6.283,G()*j*.8,s*(.7+R()*.6),tint(a,b,R())]},{R:2.9,sp:1.1});
+ const g=new THREE.Group(),br=o(3400,8.6,10,.95,0xb8693f,0x6e3524,.15,0),si=o(3800,6.6,7.7,.16,0xe9edf2,0x8f99a8,.075,5),go=o(3600,4.3,5.6,.015,0xffdf9a,0xd9a552,.055,7);g.add(br,si,go);g.rotation.set(.1,0,.2);pts.push(br,si,go);const s=at(2,w,g);s.tags=[['Bronze: raw',g,V(0,.6,9.6)],['Silver: cleaned',g,V(-6.9,.5,-2)],['Gold: ready to use',g,V(4.1,.4,3)]]}
+let feed;
+{const w=world(5.4,paint(1024,ice),0xc4f1fa,{tilt:-.2,bump:4});spin.push([w.body,.03]);const rk=paint(512,rock),mo=[V(-7.8,4.9,1.5),V(7.3,4.4,2),V(-6.2,-6.2,3)],s=at(3,w);
+ mo.forEach((p,i)=>{const m=world([1.25,1.05,.9][i],rk,[0xf2b492,0x9b8f98,0xd58a7a][i],{bump:5});m.position.copy(p);m.body.rotation.y=i*2;spin.push([m.body,.08]);s.add(m)});
+ const n=Math.round(1500*small),g=new THREE.BufferGeometry(),A=new Float32Array(n*4),K=new Float32Array(n*3);for(let i=0;i<n;i++){A.set([i%3,R(),G(),G()],i*4);const c=tint([0xf2b492,0xf8ece3,0xa5e3ef][i%3],0xffffff,R()*.3);K.set([c.r,c.g,c.b],i*3)}
+ g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(n*3),3));g.setAttribute('a',new THREE.BufferAttribute(A,4));g.setAttribute('c',new THREE.BufferAttribute(K,3));
+ feed=new THREE.Points(g,new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{T:{value:0},S:{value:1},M:{value:mo}},vertexShader:`attribute vec4 a;attribute vec3 c;uniform float T,S;uniform vec3 M[3];varying vec3 k;varying float o;void main(){vec3 m=a.x<.5?M[0]:a.x<1.5?M[1]:M[2];float t=fract(a.y+T*.09);vec3 e=normalize(m*vec3(.6,.7,1.)+vec3(0,0,4.))*5.4,q=(m+e)*.5+normalize(cross(m,vec3(0,0,1)))*3.2+vec3(0,0,2.5);
+  vec3 p=mix(mix(m,q,t),mix(q,e,t),t)+vec3(a.z,a.w,a.z*a.w)*.75*pow(1.-t,1.5);k=c;o=smoothstep(0.,.1,t)*smoothstep(1.,.93,t);vec4 v=modelViewMatrix*vec4(p,1.);gl_PointSize=clamp(.13*S/-v.z,1.,10.);gl_Position=projectionMatrix*v;}`,fragmentShader:'varying vec3 k;varying float o;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(k,o*smoothstep(.5,.2,d));}'}));feed.frustumCulled=false;s.add(feed);
+ s.tags=[['Loan allocations',s,mo[0].clone().add(V(0,-2.1,0))],['Repayments',s,mo[1].clone().add(V(0,-1.9,0))],['Call events',s,mo[2].clone().add(V(0,-1.7,0))],['One lakehouse on Iceberg',s,V(1.2,-6.7,0)]]}
+{const g=swarm(17000*small,t=>{const u=R()**1.7,r=.35+u*11,arm=Math.floor(R()*3)*2.094,j=(R()<.5?-1:1)*R()**2.4*(1.1-u*.35);return[r,arm-Math.log(r+.6)*2.5+j,G()*(1.1*Math.exp(-r*.7)+.12),.05+R()*.09,u<.2?tint(0xfff0dd,0xffc9a0,u*4):tint(0xf2b492,0x9ad4e4,u*1.1)]},{sp:.35,al:.62,add:1});g.rotation.set(.12,0,.16);pts.push(g);at(4,g);stops[5]=stops[4]}
+const hole=new THREE.Mesh(new THREE.PlaneGeometry(26,26),new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.CustomBlending,blendSrc:THREE.OneFactor,blendDst:THREE.OneMinusSrcAlphaFactor,uniforms:{T:{value:0}},vertexShader:'varying vec2 u;void main(){u=uv*2.-1.;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+ fragmentShader:'precision highp float;varying vec2 u;uniform float T;'+noise.replace('i<6','i<4')+`void main(){float ti=.17,cs=cos(ti),sn=sin(ti);vec3 p=vec3(0,sn,-cs)*17.,F=-normalize(p),X=normalize(cross(F,vec3(0,1,0))),Y=cross(X,F);float ro=.2;mat2 q=mat2(cos(ro),-sin(ro),sin(ro),cos(ro));vec2 w=q*u;vec3 v=normalize(F*1.55+X*w.x+Y*w.y);
+ float h2=dot(cross(p,v),cross(p,v)),al=0.;vec3 col=vec3(0);bool cap=false;for(int i=0;i<110;i++){float r=length(p);if(r<1.02){cap=true;break;}if(r>18.&&dot(p,v)>0.)break;float s=clamp(r*.13,.05,1.6);vec3 o=p;v+=-1.5*h2*p/(r*r*r*r*r)*s;p+=v*s;
+ if(o.y*p.y<0.){vec3 z=mix(o,p,o.y/(o.y-p.y));float d=length(z);if(d>2.5&&d<8.6){float k=(d-2.5)/6.1,an=atan(z.z,z.x)+T*2.2/pow(d,1.5);float tx=f(vec3(cos(an)*2.4,sin(an)*2.4,d*2.6))*1.5;tx*=.75+.5*n(vec3(d*9.,cos(an)*1.5,sin(an)*1.5));
+ float e=pow(1.-k,1.5)*smoothstep(0.,.05,k)*smoothstep(.08,.5,tx)*tx;float dop=1.-.62*dot(normalize(vec3(-z.z,0.,z.x)),normalize(v));vec3 c=mix(vec3(1.,.96,.90),vec3(.95,.52,.36),smoothstep(0.,.42,k));c=mix(c,vec3(.45,.14,.18),smoothstep(.4,1.,k));c=mix(c,vec3(.80,.96,1.),clamp((dop-1.25)*1.3,0.,.6));float a=clamp(e*1.5,0.,1.)*(1.-al);col+=c*e*dop*2.*(1.-al);al+=a*.8;}}}
+ if(cap)al=1.;float edge=smoothstep(1.,.86,length(u));gl_FragColor=vec4(col*edge,al*edge);}`}));
+at(6,hole);
+
+// Sky, stars and warp streaks
+const dome=new THREE.Mesh(new THREE.SphereGeometry(1500,48,32),new THREE.MeshBasicMaterial({map:paint(2048,sky),side:THREE.BackSide,depthWrite:false,fog:false}));dome.renderOrder=-5;scene.add(dome);
+const starMat=(line)=>new THREE.ShaderMaterial({transparent:true,depthWrite:false,uniforms:{c:{value:V()},v:{value:V()},S:{value:1}},vertexShader:`attribute vec2 s;attribute vec3 k;uniform vec3 c,v;uniform float S;varying vec3 K;varying float o;void main(){vec3 B=vec3(260.),p=mod(position-c+B*.5,B)-B*.5;float d=length(p);p+=c+v*s.y;vec4 m=viewMatrix*vec4(p,1.);K=k;o=smoothstep(130.,60.,d)*smoothstep(3.,14.,d)*${line?'clamp(length(v)*.35,0.,.75)*(1.-s.y)':'1.'};gl_PointSize=clamp(s.x*S/-m.z,1.,5.);gl_Position=projectionMatrix*m;}`,fragmentShader:`varying vec3 K;varying float o;void main(){float a=1.;${line?'':'a=smoothstep(.5,.1,length(gl_PointCoord-.5));'}gl_FragColor=vec4(K,o*a);}`});
+const starGeo=(n,two)=>{const P=[],S=[],K=[];for(let i=0;i<n;i++){const p=[R()*260,R()*260,R()*260],c=tint([0xfff4ea,0xffd9c2,0xc9eef6][i%3],0xffffff,R()),z=.06+R()**4*.32;for(let j=0;j<(two?2:1);j++){P.push(...p);S.push(z,j);K.push(c.r,c.g,c.b)}}const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(P,3));g.setAttribute('s',new THREE.Float32BufferAttribute(S,2));g.setAttribute('k',new THREE.Float32BufferAttribute(K,3));return g};
+const stars=new THREE.Points(starGeo(Math.floor(5200*small)),starMat()),warp=new THREE.LineSegments(starGeo(Math.floor(1500*small),1),starMat(1));stars.frustumCulled=warp.frustumCulled=false;scene.add(stars,warp);
+{const n=2600,P=new Float32Array(n*3),K=new Float32Array(n*3);for(let i=0;i<n;i++){const d=V(G(),G(),G()).normalize().multiplyScalar(1300),b=.25+R()**3*.75,c=tint(0xffe9dc,0xc9eef6,R()).multiplyScalar(b);P.set([d.x,d.y,d.z],i*3);K.set([c.r,c.g,c.b],i*3)}const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(P,3));g.setAttribute('color',new THREE.BufferAttribute(K,3));dome.add(new THREE.Points(g,new THREE.PointsMaterial({size:1.6,sizeAttenuation:false,vertexColors:true,depthWrite:false})))}
+
+// Debris to fly through between stops
+const shard=new THREE.IcosahedronGeometry(1,1);{const p=shard.attributes.position,m={};for(let i=0;i<p.count;i++){const k=[p.getX(i),p.getY(i),p.getZ(i)].map(v=>v.toFixed(2)).join(),f=m[k]??=.68+R()*.55;p.setXYZ(i,p.getX(i)*f,p.getY(i)*f*.8,p.getZ(i)*f)}shard.computeVertexNormals()}
+const stone=new THREE.MeshPhongMaterial({color:0xa27c74,shininess:8,flatShading:true,transparent:true,opacity:0}),debris=new THREE.InstancedMesh(shard,stone,Math.floor(620*small));debris.frustumCulled=false;scene.add(debris);{
+ const o=new THREE.Object3D(),legs=[0,1,2,3,5];for(let i=0;i<debris.count;i++){const l=legs[i%5],A=spots[l],Z=spots[l+1],t=.12+R()*.78,g=R()*6.283,d=5+R()**1.6*34,dir=Math.sign(Z.x-A.x)||1;
+ o.position.copy(A).addScaledVector(view[l],27).lerp(tmpV.copy(Z).addScaledVector(view[l+1],27),t);o.position.x+=dir*Math.sin(Math.PI*t)*17+Math.cos(g)*d;o.position.y+=Math.sin(Math.PI*t)*4+Math.sin(g)*d*.7;o.rotation.set(R()*6,R()*6,R()*6);o.scale.setScalar(.12+R()**5*(d>12?2.6:.7));o.updateMatrix();debris.setMatrixAt(i,o.matrix);debris.setColorAt(i,tint([0xffffff,0xf2b492,0xcfd8e0][i%3],0xffffff,R()*.5))}}
+
+// The probe
+const probe=new THREE.Group();{
+ const M=(c,s=40,e=0)=>new THREE.MeshPhongMaterial({color:c,shininess:s,specular:0x8a7a70,emissive:e,flatShading:true}),add=(g,m,x=0,y=0,z=0,rx=0,ry=0,rz=0,p=probe)=>{const k=new THREE.Mesh(g,m);k.position.set(x,y,z);k.rotation.set(rx,ry,rz);p.add(k);return k};
+ const foil=M(0xd99a5e,70,0x2a1408),white=M(0xf3e9e0),dark=M(0x4a3a44),cell=M(0x2f5f7c,90,0x07141c);
+ add(new THREE.CylinderGeometry(.26,.26,.5,8),foil,0,0,0,Math.PI/2);add(new THREE.CylinderGeometry(.27,.27,.07,8),dark,0,0,-.17,Math.PI/2);add(new THREE.CylinderGeometry(.27,.27,.07,8),dark,0,0,.17,Math.PI/2);
+ const dish=[[0,0],[.12,.015],[.24,.06],[.33,.13],[.36,.165]].map(p=>new THREE.Vector2(...p));const dm=M(0xf3e9e0);dm.side=THREE.DoubleSide;dm.flatShading=false;add(new THREE.LatheGeometry(dish,28),dm,0,.3,-.12,-.5);add(new THREE.CylinderGeometry(.012,.012,.26,6),white,0,.44,-.2,-.5);add(new THREE.SphereGeometry(.03,10,8),white,0,.55,-.26);
+ for(const s of[-1,1]){add(new THREE.CylinderGeometry(.018,.018,.3,6),white,s*.38,0,0,0,0,Math.PI/2);for(let i=0;i<3;i++){add(new THREE.BoxGeometry(.33,.5,.022),cell,s*(.7+i*.355),0,0,-1.1);for(const y of[-.12,.12])add(new THREE.BoxGeometry(.33,.012,.03),white,s*(.7+i*.355),y*Math.cos(1.1),-y*Math.sin(1.1),-1.1)}}
+ add(new THREE.CylinderGeometry(.012,.012,.7,6),white,.1,-.42,.1,0,0,.3);add(new THREE.BoxGeometry(.09,.09,.09),dark,.2,-.76,.1);add(new THREE.CylinderGeometry(.08,.14,.16,12),dark,0,0,.33,Math.PI/2);
+ probe.jet=new THREE.Mesh(new THREE.ConeGeometry(.1,1,16,1,true),new THREE.MeshBasicMaterial({color:0xa5e3ef,transparent:true,opacity:.7,blending:THREE.AdditiveBlending,depthWrite:false}));probe.jet.rotation.x=Math.PI/2;probe.jet.position.z=.9;probe.add(probe.jet)}
+scene.add(probe);const sun=new THREE.DirectionalLight(0xffeedd,1.15);sun.position.copy(L).multiplyScalar(50);scene.add(sun,new THREE.HemisphereLight(0x8fb8c8,0x5a2f38,.55));
+const pPos=[[-.72,-.55,1],[.6,-.62,.8],[.66,.72,.7],[.42,.94,.5],[.8,-.6,0],[.8,-.6,0],[-.62,.5,.62]];
+
+const tagBox=document.querySelector('#tags');stops.forEach((s,i)=>{if(i!==5&&s.tags)s.tags=s.tags.map(([t,o,p])=>{const e=document.createElement('span');e.textContent=t;tagBox.append(e);return[e,o,p]})});
+
+let W=0,H=0,dpr=Math.min(devicePixelRatio||1,1.75);const size=()=>{W=innerWidth;H=innerHeight;gl.setPixelRatio(dpr);gl.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix()};
+let sS=where(),mx=0,my=0,px=0,py=0,last=0,T=0,slow=0;const old=V(),vel=V(),a=V(),b=V(),tgt=V(),tmp=V();let first=1;
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/W*2-1;my=e.clientY/H*2-1}},{passive:true});
+const foc=()=>H/2/Math.tan(cam.fov*Math.PI/360);
+const camAt=(i,out,r)=>{const rad=Math.min(r.width,r.height)*.5*fill[i];out.copy(view[i]).multiplyScalar(10*foc()/Math.max(60,rad)).add(spots[i]);return out};
+const frame=t=>{const dt=Math.min(.05,(t-last)/1000||.016);last=t;if(!calm)T+=dt;
+ const s=where();sS=calm||first?s:sS+(s-sS)*(1-Math.exp(-dt*7));if(Math.abs(s-sS)<.0004)sS=s;nav(sS);
+ const i=Math.min(N-2,Math.floor(sS)),k=sS-i,e=sm(k),ra=ports[i].getBoundingClientRect(),rb=ports[i+1].getBoundingClientRect();
+ camAt(i,a,ra);camAt(i+1,b,rb);cam.position.lerpVectors(a,b,e);const arc=Math.sin(Math.PI*e),dir=Math.sign(spots[i+1].x-spots[i].x)||1;cam.position.x+=dir*arc*17;cam.position.y+=arc*4;
+ px+=(mx-px)*.04;py+=(my-py)*.04;
+ tgt.lerpVectors(spots[i],spots[i+1],sm(k*1.35));cam.up.set(Math.sin(-dir*arc*.22),1,0);cam.lookAt(tgt);
+ if(!calm){cam.translateX(px*.9);cam.translateY(-py*.6);cam.lookAt(tgt)}
+ const cx=mix(ra.left+ra.width/2,rb.left+rb.width/2,e),cy=W>760?H/2:mix(mix(ra.top+ra.height/2,rb.top+rb.height/2,e),H/2,sm(k*2)*(1-sm(k*2-1)));cam.setViewOffset(W,H,W/2-cx,H/2-cy,W,H);cam.updateMatrixWorld();
+ stone.opacity=i===4?0:sm(arc*2.5);debris.visible=stone.opacity>.01;
+ vel.lerp(tmp.copy(cam.position).sub(old).multiplyScalar(first?0:.016/dt),.25);old.copy(cam.position);const sp=vel.length();
+ stops.forEach((g,j)=>{if(j!==5)g.visible=j===4?sS>3.2&&sS<5.8:Math.abs(sS-j)<.995&&(j<6||sS>5.1);if(j<4||j===6)g.scale.setScalar(Math.max(.001,sm((1-Math.abs(sS-j))*4)))});
+ stars.material.uniforms.c.value.copy(cam.position);warp.material.uniforms.c.value.copy(cam.position);warp.material.uniforms.v.value.copy(vel).multiplyScalar(calm?0:-5);
+ const S=foc()*dpr;stars.material.uniforms.S.value=S*2.2;const edge=W>760?ra.left/W*2-1:-9;pts.forEach((p,n)=>{p.material.uniforms.E.value=n<4&&(n?i===2:i===0)?mix(edge,-9,Math.min(1,k*3)):-9;p.material.uniforms.T.value=T;p.material.uniforms.S.value=S});feed.material.uniforms.T.value=T;feed.material.uniforms.S.value=S;
+ stops[4].children[0].material.uniforms.al.value=mix(.045,.5,sm(Math.abs(sS-4.5)*2-1));
+ spin.forEach(([m,v])=>{m.rotation.y+=calm?0:v*dt});dome.position.copy(cam.position);
+ hole.quaternion.copy(cam.quaternion);hole.material.uniforms.T.value=T+20;
+ // probe flies in camera space, tethered to the world on screen
+ const A=pPos[i],Bp=pPos[i+1],rad=Math.min(mix(ra.width,rb.width,e),mix(ra.height,rb.height,e))/2,u=foc()/7,q=mix(A[2],Bp[2],e)*Math.min(1,rad/400+.12);
+ probe.visible=q>.02;probe.position.set(mix(A[0],Bp[0],e)*rad/u+Math.sin(T*.7)*.05+px*.12,-mix(A[1],Bp[1],e)*rad/u+Math.cos(T*.9)*.05,-7).applyMatrix4(cam.matrixWorld);
+ probe.quaternion.copy(cam.quaternion);probe.rotateY(-.65+Math.sin(T*.3)*.14-dir*arc*.5);probe.rotateX(.34+Math.sin(T*.43)*.07);probe.rotateZ(-.18-dir*arc*.7);probe.scale.setScalar(Math.max(.001,q*.92));
+ const j=Math.min(3,.18+sp*.9+Math.sin(T*31)*.03);probe.jet.scale.set(1,j,1);probe.jet.position.z=.42+j/2;
+ stops.forEach((g,n)=>{if(n===5||!g.tags)return;const on=Math.abs(sS-n)<.12,r=ports[n].getBoundingClientRect();g.tags.forEach(([el,o,p])=>{if(!on){el.style.opacity=0;return}tmp.copy(p).applyMatrix4(o.matrixWorld).project(cam);const w=el.offsetWidth,x=Math.min(W-w-8,Math.max(8,(tmp.x+1)/2*W-w/2)),y=(1-tmp.y)/2*H-14;el.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`;el.style.opacity=y>60&&y<H-20?1:0})});
+ gl.render(scene,cam);first=0;
+ if(!calm){slow=dt>.03?slow+1:Math.max(0,slow-1);if(slow>45&&dpr>.8){dpr=Math.max(.8,dpr*.75);slow=0;size()}}};
+size();
+if(calm){const go=()=>requestAnimationFrame(frame);addEventListener('scroll',go,{passive:true});addEventListener('resize',()=>{size();go()});go()}
+else{addEventListener('resize',size);const loop=t=>{frame(t);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+}
+}
+</script>
+</body>
+</html>
