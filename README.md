@@ -1,6 +1,6 @@
 # ankushpgowda06.github.io
 
-My personal website: a scroll-driven flight through my work as a data engineer, with alien dogfights between stops, a 40-second battle to defend a database from bad data, and a small SQL console you can use to query my career.
+My personal website: a scroll-driven flight through my work as a data engineer, with alien dogfights between stops and a small SQL console you can use to query my career.
 
 Live at https://ankushpgowda06.github.io
 
